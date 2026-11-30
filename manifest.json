@@ -135,8 +135,8 @@
       "size": 23033
     },
     "lisps/UPDATEBLOCK.lsp": {
-      "sha256": "5784a6d586d1e5c96ae49f53b035f4a038819e5f4a916b4306bf3066950af0c0",
-      "size": 15930
+      "sha256": "14ca1ed3e87346972f53ec8f600b515ac5d039b18b4b640f1ee243166a0bc9c7",
+      "size": 17694
     },
     "lisps/VG.lsp": {
       "sha256": "4ec288345286be4d94747e107d50c0c1dcbd3a8e527ef64ad1c87e4500e27ff9",
@@ -223,8 +223,8 @@
       "size": 2097
     },
     "masters/FORMATOS ANOTATIVOS ACAD_2025.dwg": {
-      "sha256": "4b42653acd4a327e8b412a755e9f78f30fdbea9523ffc027a344a450a893e4e0",
-      "size": 4077191
+      "sha256": "4fd718c86cca4a92374d2841b7865f4a4cfb3f5739d45a3da9e0e16fff260bf3",
+      "size": 4073612
     },
     "masters/SINCAL_MARCA_DE_V1.dwg": {
       "sha256": "dbf4bdd638a92a2bd830d3621e46b14f165b38704b236ef827c076ee8d18a607",
@@ -352,5 +352,5 @@
     }
   },
   "schema": 1,
-  "source_commit": "df366e799ed7b9d4ff202e8e2b36806467579402"
+  "source_commit": "acd976f021e5f6456b5f1f3db50cfde294d6de70"
 }
