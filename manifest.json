@@ -103,8 +103,8 @@
       "size": 11520
     },
     "lisps/SEL-SC.lsp": {
-      "sha256": "fd2f79f8724a1037884d7947ee6f0af5a96299049236830cee3c5a2b9d0335e8",
-      "size": 7386
+      "sha256": "fe49b5b77995499d515f557dceeaa50508285ed70d55dc2ed03fe04e447bd069",
+      "size": 8002
     },
     "lisps/SETUP-A1.lsp": {
       "sha256": "bcfc6d8d8a525905a8717ce2cfa72e5d5f297ab73917217e50510f95cf7d07f9",
@@ -352,5 +352,5 @@
     }
   },
   "schema": 1,
-  "source_commit": "e3837752df82a93135553954a6918ca4ff4e9b16"
+  "source_commit": "b56f386f27d3c0a9cf507ab3d7631108680eb580"
 }
