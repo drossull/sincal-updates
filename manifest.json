@@ -83,8 +83,8 @@
       "size": 3046
     },
     "lisps/PURGEALL.lsp": {
-      "sha256": "023b6bea63be02b97fc93bbd79443dac58ca8810f623a082ceed9424f009dfc0",
-      "size": 1677
+      "sha256": "bd50e5a9940c6d6ca17e70a8c8bd1a9b01098310afd41f87ae505949eaa4045e",
+      "size": 1551
     },
     "lisps/REV-EDIT.lsp": {
       "sha256": "a64b797dceb29473c44789a612d6334ec7b04d1e08d241e19cbb31c205f21a17",
@@ -115,12 +115,12 @@
       "size": 2530
     },
     "lisps/SINCALISP.lsp": {
-      "sha256": "6e80ae22b348c7d1b69b960088ef5f85dd7eb1250e82a239aa4d3b96909b010e",
-      "size": 11324
+      "sha256": "47976b2413991c51bd1114a1d6bfcc33fc1c63f7a92cfe77caf57feb7cd0d1b5",
+      "size": 11321
     },
     "lisps/SINCAL_ESCALAS.lsp": {
-      "sha256": "c62233173f9601e8886697ba82a8abf3ebd492d2d093bbf0672d711ac924a807",
-      "size": 1775
+      "sha256": "594f0d1b42ed5d73d0a9192115be50589dde50e152fa49e03914c21d4e161f28",
+      "size": 3080
     },
     "lisps/SINCAL_PROPS.lsp": {
       "sha256": "7cf7c1a306cbba07b08286130461bcdb582f8ddfe1d08fb7daaa8fdafe6242d9",
@@ -311,12 +311,12 @@
       "size": 149
     },
     "scripts/PURGEALL.ps1": {
-      "sha256": "a307c3f57a8aef57a2efbcca929e256be94997b76fee66591c1022f0c931439b",
-      "size": 2567
+      "sha256": "3e823771b0e847a361ca29bba8c8909d9be0796e191bbda72efa59bd01ae6810",
+      "size": 2459
     },
     "scripts/PURGEALL.scr": {
-      "sha256": "cdf6d1976bd6e1f0906627a4dfa16af22c98fab349b21eabe78659c5a8019789",
-      "size": 128
+      "sha256": "32f1fce2c6e3532d1975586032c4d806afe7adfc90338c4c6d03017d3109a97a",
+      "size": 95
     },
     "scripts/SINCAL_ENGINE.ps1": {
       "sha256": "360364046295115e57455d6b774aee5a940e99f34a3afa04598ee668bd1fddd5",
@@ -343,14 +343,14 @@
       "size": 202
     },
     "startup/SINCAL_STARTUP.lsp": {
-      "sha256": "25e2c34b4c5cd00f1737b302a343b6e38c87cd176f6546fc074d624b6cc57971",
-      "size": 7684
+      "sha256": "b8c79e6c5ac4bfaf16aec7ecb1faa22307690daae78947e61c5a1197c1411882",
+      "size": 8705
     },
     "tutoriales.json": {
-      "sha256": "1e2fda504b361222689c8835054b53d062148b86fd8a92ef2c0ae3954c5f27de",
-      "size": 69801
+      "sha256": "f61bac1d85c8190a5d547f113b927cc56aa708138a6a309839bcf349fb4d0ced",
+      "size": 69832
     }
   },
   "schema": 1,
-  "source_commit": "b56f386f27d3c0a9cf507ab3d7631108680eb580"
+  "source_commit": "ae1f911e56f5f3936a01cf3e191985c0332122f0"
 }
