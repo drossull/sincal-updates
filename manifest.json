@@ -103,8 +103,8 @@
       "size": 11520
     },
     "lisps/SEL-SC.lsp": {
-      "sha256": "2a3a6edf259a9a5e2e5edae450c11195b17d22e6375bb8c21b9ffa803c7aee37",
-      "size": 6512
+      "sha256": "fd2f79f8724a1037884d7947ee6f0af5a96299049236830cee3c5a2b9d0335e8",
+      "size": 7386
     },
     "lisps/SETUP-A1.lsp": {
       "sha256": "bcfc6d8d8a525905a8717ce2cfa72e5d5f297ab73917217e50510f95cf7d07f9",
@@ -347,10 +347,10 @@
       "size": 7684
     },
     "tutoriales.json": {
-      "sha256": "c38c1e29efc7dd1165688df7d1dee42744c0aaf716a1eeb65cec6e151bada53c",
-      "size": 69336
+      "sha256": "1e2fda504b361222689c8835054b53d062148b86fd8a92ef2c0ae3954c5f27de",
+      "size": 69801
     }
   },
   "schema": 1,
-  "source_commit": "c11a162bab00a795a1f1e972aced443620ea85c4"
+  "source_commit": "e3837752df82a93135553954a6918ca4ff4e9b16"
 }
