@@ -223,8 +223,8 @@
       "size": 2097
     },
     "masters/FORMATOS ANOTATIVOS ACAD_2025.dwg": {
-      "sha256": "1245524e126a6923af3679dd62879995cb612ade7171b05c28775d9ccc5fe4d7",
-      "size": 4078199
+      "sha256": "48e55338d712791907b4f05ed03f13d989b53f2160731180e45ce18dff26fcb3",
+      "size": 4416140
     },
     "masters/SINCAL_MARCA_DE_V1.dwg": {
       "sha256": "dbf4bdd638a92a2bd830d3621e46b14f165b38704b236ef827c076ee8d18a607",
@@ -352,5 +352,5 @@
     }
   },
   "schema": 1,
-  "source_commit": "ae1f911e56f5f3936a01cf3e191985c0332122f0"
+  "source_commit": "663f42707fcc5a52f82b4890b1d5d78e111a6d87"
 }
