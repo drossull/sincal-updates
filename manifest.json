@@ -51,8 +51,8 @@
       "size": 2997
     },
     "lisps/MARCAS-SC.lsp": {
-      "sha256": "277c9456505c3dd0c3dd06312e55bd0b6bb22828eb69b1eee5bb857bd3ca879f",
-      "size": 39735
+      "sha256": "6e2b176d242fa6a6cdd4202f3b40da775b111f6dbe340bc56118093a21861030",
+      "size": 40147
     },
     "lisps/MC.lsp": {
       "sha256": "1688561773383d6a666bdaaaa901ead561bdae258a3724fac1af3d53a59a9ce7",
@@ -352,5 +352,5 @@
     }
   },
   "schema": 1,
-  "source_commit": "af9834efabaef29cd6e4a44e88f6ff449d951cdf"
+  "source_commit": "abf4ab10f030142ac2d6bc54f074f49eb788b802"
 }
